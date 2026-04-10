@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-neuro-beige: #FDFCF8;
+  --color-neuro-blue: #E0F2F1;
+  --color-neuro-green: #E8F5E9;
+  --color-neuro-ink: #1A1C1E;
+}
+
+@layer base {
+  body {
+    @apply bg-neuro-beige text-neuro-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  
+  .neuro-button {
+    @apply px-6 py-3 rounded-full font-medium transition-all duration-300 active:scale-95;
+  }
+}
